@@ -1,0 +1,33 @@
+{
+  "format_version": 1,
+  "version": 4,
+  "fields": {
+    "location": {
+      "type": "geolocation",
+      "label": "Your town",
+      "description": "Turn off Auto-detect location, type your town in Search city, then pick it from the list. Not listed? Pick the nearest bigger town: within 100 km is close enough for the sky. With auto-detect on, the app can only guess from the bar's time zone.",
+      "default": { "mode": "auto", "name": "Auto" }
+    },
+    "hour24": {
+      "type": "boolean",
+      "label": "24-hour clock",
+      "default": false
+    },
+    "sounds": {
+      "type": "boolean",
+      "label": "Sounds",
+      "description": "A soft click on every control.",
+      "default": true
+    },
+    "show_tips": {
+      "type": "enum",
+      "label": "Show tips",
+      "description": "Once: the tips show the first time the app opens. Always: they show every time it opens.",
+      "default": "once",
+      "options": [
+        { "value": "once", "label": "Once" },
+        { "value": "always", "label": "Always" }
+      ]
+    }
+  }
+}

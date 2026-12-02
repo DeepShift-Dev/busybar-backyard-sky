@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "io.github.deepshift-dev.bkyardsk",
+  "name": "Backyard Sky",
+  "version": "1.0.0",
+  "api_version": "27.14.0",
+  "description": "What is worth looking at in tonight's sky from your town: planets, the moon and meteor showers.",
+  "author": "DeepShift-Dev",
+  "heap_size_kib": 128
+}
